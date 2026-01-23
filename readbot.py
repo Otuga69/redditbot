@@ -3,8 +3,6 @@ import praw
 import requests
 from datetime import datetime
 
-# Reddit API credentials
-# Get these from: https://www.reddit.com/prefs/apps
 REDDIT_CLIENT_ID = "your_client_id"
 REDDIT_CLIENT_SECRET = "your_client_secret"
 REDDIT_USER_AGENT = "python:reddit_scraper:v1.0"
